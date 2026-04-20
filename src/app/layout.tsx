@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "New Icon Gym | Your Ultimate Fitness Club",
-  description: "Ekosistem kebugaran digital New Icon Gym. Join our classes in Bronx, NY or Surabaya, ID.",
+  title: "New Icon Gym Surabaya | Gym dengan Jiwa Kekeluargaan",
+  description: "Fitness Center & Aerobic Club terjangkau di Surabaya Timur. Mulai Rp 25.000/visit. Solidaritas, Support, dan Kehangatan Keluarga.",
 };
 
 export default function RootLayout({

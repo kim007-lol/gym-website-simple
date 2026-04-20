@@ -6,10 +6,10 @@ import { Home, Calendar, UserPlus, User } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const navItems = [
-  { name: "Beranda", href: "/", icon: Home },
-  { name: "Jadwal", href: "/jadwal", icon: Calendar },
-  { name: "Daftar", href: "/daftar", icon: UserPlus },
-  { name: "Profil", href: "/profil", icon: User },
+  { name: "Beranda", href: "/#beranda", icon: Home },
+  { name: "Fasilitas", href: "/#fasilitas", icon: Calendar },
+  { name: "Daftar", href: "https://wa.me/6281216115104", icon: UserPlus },
+  { name: "Profil Tim", href: "/#tim", icon: User },
 ];
 
 export function BottomNav() {

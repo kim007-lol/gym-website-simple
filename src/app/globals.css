@@ -49,16 +49,16 @@
 }
 
 :root, .dark {
-  --background: #1a1a1a;
-  --foreground: #ffffff;
-  --card: #1a1a1a;
-  --card-foreground: #ffffff;
-  --popover: #1a1a1a;
-  --popover-foreground: #ffffff;
+  --background: #0A0A0A;
+  --foreground: #FFFFFF;
+  --card: #1C1C1C;
+  --card-foreground: #FFFFFF;
+  --popover: #0A0A0A;
+  --popover-foreground: #FFFFFF;
   --primary: #ffc845;
   --primary-foreground: #000000;
-  --secondary: #f2c75c;
-  --secondary-foreground: #000000;
+  --secondary: #2a2a2a;
+  --secondary-foreground: #ffffff;
   --muted: #2a2a2a;
   --muted-foreground: #a3a3a3;
   --accent: #f2c75c;
@@ -72,7 +72,7 @@
   --chart-3: #888888;
   --chart-4: #555555;
   --chart-5: #333333;
-  --sidebar: #1a1a1a;
+  --sidebar: #1C1C1C;
   --sidebar-foreground: #ffffff;
   --sidebar-primary: #ffc845;
   --sidebar-primary-foreground: #000000;

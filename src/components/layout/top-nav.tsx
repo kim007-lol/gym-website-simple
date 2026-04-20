@@ -8,21 +8,21 @@ import {
   SheetHeader,
   SheetTitle,
   SheetTrigger,
+  SheetClose,
 } from "@/components/ui/sheet";
 
 const desktopNavItems = [
-  { name: "Beranda", href: "/" },
-  { name: "Jadwal Kelas", href: "/jadwal" },
-  { name: "Pelatih", href: "/pelatih" },
-  { name: "Tentang Kami", href: "/tentang" },
+  { name: "Beranda", href: "/#beranda" },
+  { name: "Fasilitas", href: "/#fasilitas" },
+  { name: "Kelas", href: "/#program" },
+  { name: "Harga", href: "/#harga" },
+  { name: "Tim", href: "/#tim" },
+  { name: "Testimoni", href: "/#testimoni" },
 ];
 
 const secondaryNavItems = [
   ...desktopNavItems,
-  { name: "Harga Paket", href: "/harga" },
-  { name: "Kebijakan Privasi", href: "/privasi" },
-  { name: "Syarat & Ketentuan", href: "/syarat" },
-  { name: "FAQ", href: "/faq" },
+  { name: "Kontak", href: "/#kontak" },
 ];
 
 export function TopNav() {
@@ -44,40 +44,10 @@ export function TopNav() {
               {item.name}
             </Link>
           ))}
-          <Button className="font-bold text-primary-foreground">Gabung Sekarang</Button>
+          <a href="https://wa.me/6281216115104?text=Halo,%20saya%20ingin%20mendaftar%20member%20New%20Icon%20Gym" target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center justify-center rounded-lg border border-transparent bg-primary h-8 px-4 font-bold text-black hover:bg-primary/80 transition-colors">Daftar Sekarang</a>
         </nav>
 
-        {/* Mobile Hamburger Menu */}
-        <div className="md:hidden">
-          <Sheet>
-            <SheetTrigger className="inline-flex h-10 w-10 items-center justify-center rounded-md hover:text-primary transition-colors">
-              <Menu className="h-6 w-6" />
-              <span className="sr-only">Toggle Menu</span>
-            </SheetTrigger>
-            <SheetContent side="right" className="w-[300px] bg-background border-border sm:w-[400px]">
-              <SheetHeader>
-                <SheetTitle className="text-left text-primary font-bold">Menu Navigasi</SheetTitle>
-                <SheetDescription className="text-left">
-                  Jelajahi ekosistem kebugaran New Icon Gym.
-                </SheetDescription>
-              </SheetHeader>
-              <div className="flex flex-col space-y-4 mt-8">
-                {secondaryNavItems.map((item) => (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    className="text-lg font-medium text-foreground transition-colors hover:text-primary block py-2 border-b border-border"
-                  >
-                    {item.name}
-                  </Link>
-                ))}
-                <div className="pt-4">
-                  <Button className="w-full font-bold text-primary-foreground">Gabung Sekarang</Button>
-                </div>
-              </div>
-            </SheetContent>
-          </Sheet>
-        </div>
+        {/* Mobile Hamburger Menu dihilangkan karena menggunakan BottomNav */}
       </div>
     </header>
   );
